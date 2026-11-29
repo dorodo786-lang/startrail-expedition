@@ -1,0 +1,32 @@
+{
+  "cottage-flower-border": {
+    "has_alpha": true,
+    "opaque_pixels": 0,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparent_pixels": 982587,
+    "visible_rect": [
+      18,
+      175,
+      1498,
+      607
+    ]
+  },
+  "round-garden-shrub": {
+    "has_alpha": true,
+    "opaque_pixels": 0,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparent_pixels": 821238,
+    "visible_rect": [
+      64,
+      134,
+      1404,
+      755
+    ]
+  }
+}

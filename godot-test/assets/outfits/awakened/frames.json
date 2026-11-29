@@ -1,0 +1,342 @@
+{
+	"ciela": {
+		"frames": [
+			{
+				"body_height": 310.0,
+				"offset_x": 2.0,
+				"region": [
+					20,
+					68,
+					408,
+					310
+				]
+			},
+			{
+				"body_height": 310.0,
+				"offset_x": -4.5,
+				"region": [
+					477,
+					68,
+					368,
+					310
+				]
+			},
+			{
+				"body_height": 300.0,
+				"offset_x": -18.0,
+				"region": [
+					895,
+					73,
+					392,
+					300
+				]
+			},
+			{
+				"body_height": 280.0,
+				"offset_x": -9.5,
+				"region": [
+					1344,
+					72,
+					398,
+					280
+				]
+			},
+			{
+				"body_height": 294.0,
+				"offset_x": -7.5,
+				"region": [
+					22,
+					517,
+					385,
+					294
+				]
+			},
+			{
+				"body_height": 293.0,
+				"offset_x": 12.0,
+				"region": [
+					468,
+					520,
+					419,
+					293
+				]
+			},
+			{
+				"body_height": 337.0,
+				"offset_x": 0.0,
+				"region": [
+					887,
+					479,
+					444,
+					337
+				]
+			},
+			{
+				"body_height": 323.0,
+				"offset_x": 0.0,
+				"region": [
+					1331,
+					494,
+					443,
+					323
+				]
+			}
+		],
+		"texture": "res://assets/outfits/awakened/ciela-v2.png"
+	},
+	"lumea": {
+		"frames": [
+			{
+				"body_height": 294.84,
+				"offset_x": -1.5,
+				"region": [
+					19,
+					52,
+					403,
+					324
+				]
+			},
+			{
+				"body_height": 294.84,
+				"offset_x": -2.5,
+				"region": [
+					471,
+					52,
+					384,
+					324
+				]
+			},
+			{
+				"body_height": 297.57,
+				"offset_x": -31.0,
+				"region": [
+					905,
+					47,
+					346,
+					327
+				]
+			},
+			{
+				"body_height": 276.64,
+				"offset_x": -22.0,
+				"region": [
+					1349,
+					42,
+					363,
+					304
+				]
+			},
+			{
+				"body_height": 292.11,
+				"offset_x": -21.5,
+				"region": [
+					19,
+					498,
+					363,
+					321
+				]
+			},
+			{
+				"body_height": 291.2,
+				"offset_x": -12.5,
+				"region": [
+					456,
+					500,
+					394,
+					320
+				]
+			},
+			{
+				"body_height": 303.03,
+				"offset_x": 3.0,
+				"region": [
+					893,
+					487,
+					438,
+					333
+				]
+			},
+			{
+				"body_height": 315.77,
+				"offset_x": -6.5,
+				"region": [
+					1331,
+					473,
+					430,
+					347
+				]
+			}
+		],
+		"texture": "res://assets/outfits/awakened/lumea-v1.png"
+	},
+	"rosel": {
+		"frames": [
+			{
+				"body_height": 296.66,
+				"offset_x": -2.0,
+				"region": [
+					10,
+					52,
+					420,
+					326
+				]
+			},
+			{
+				"body_height": 295.75,
+				"offset_x": -11.0,
+				"region": [
+					471,
+					53,
+					367,
+					325
+				]
+			},
+			{
+				"body_height": 293.02,
+				"offset_x": -39.5,
+				"region": [
+					890,
+					57,
+					359,
+					322
+				]
+			},
+			{
+				"body_height": 279.37,
+				"offset_x": -26.0,
+				"region": [
+					1344,
+					47,
+					365,
+					307
+				]
+			},
+			{
+				"body_height": 293.02,
+				"offset_x": -30.5,
+				"region": [
+					11,
+					499,
+					361,
+					322
+				]
+			},
+			{
+				"body_height": 293.02,
+				"offset_x": 8.5,
+				"region": [
+					461,
+					503,
+					426,
+					322
+				]
+			},
+			{
+				"body_height": 314.86,
+				"offset_x": 0.0,
+				"region": [
+					887,
+					479,
+					444,
+					346
+				]
+			},
+			{
+				"body_height": 337.61,
+				"offset_x": -4.0,
+				"region": [
+					1331,
+					460,
+					435,
+					371
+				]
+			}
+		],
+		"texture": "res://assets/outfits/awakened/rosel-v1.png"
+	},
+	"serin": {
+		"frames": [
+			{
+				"body_height": 313.41,
+				"offset_x": -1.5,
+				"region": [
+					18,
+					56,
+					405,
+					337
+				]
+			},
+			{
+				"body_height": 313.41,
+				"offset_x": -6.5,
+				"region": [
+					470,
+					56,
+					378,
+					337
+				]
+			},
+			{
+				"body_height": 300.39,
+				"offset_x": -41.0,
+				"region": [
+					899,
+					62,
+					338,
+					323
+				]
+			},
+			{
+				"body_height": 293.88,
+				"offset_x": -35.0,
+				"region": [
+					1353,
+					44,
+					329,
+					316
+				]
+			},
+			{
+				"body_height": 297.6,
+				"offset_x": -21.0,
+				"region": [
+					28,
+					498,
+					346,
+					320
+				]
+			},
+			{
+				"body_height": 294.81,
+				"offset_x": -25.0,
+				"region": [
+					455,
+					506,
+					371,
+					317
+				]
+			},
+			{
+				"body_height": 314.34,
+				"offset_x": 1.5,
+				"region": [
+					890,
+					495,
+					441,
+					338
+				]
+			},
+			{
+				"body_height": 330.15,
+				"offset_x": -4.5,
+				"region": [
+					1331,
+					481,
+					434,
+					355
+				]
+			}
+		],
+		"texture": "res://assets/outfits/awakened/serin-v2.png"
+	}
+}

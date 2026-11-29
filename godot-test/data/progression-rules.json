@@ -1,0 +1,221 @@
+{
+  "status": "implemented_runtime_v2",
+  "supersedes": "../index.html",
+  "balance_source": "New independent design; no original prototype balance imported",
+  "baseline_stats": [
+    {
+      "name": "루메아",
+      "hp": 1100,
+      "attack": 75,
+      "defense": 90,
+      "healing": 0
+    },
+    {
+      "name": "세린",
+      "hp": 800,
+      "attack": 60,
+      "defense": 55,
+      "healing": 0
+    },
+    {
+      "name": "시엘라",
+      "hp": 720,
+      "attack": 120,
+      "defense": 40,
+      "healing": 0
+    },
+    {
+      "name": "로젤",
+      "hp": 780,
+      "attack": 45,
+      "defense": 45,
+      "healing": 110
+    }
+  ],
+  "combat_xp": 0,
+  "facility_xp_per_unit": 40,
+  "cost_per_unit": 80,
+  "facility_bonus_formula": ".90 * accumulated_units / (accumulated_units + 2)",
+  "level_formula": "100*(L-1)+2.5*(L-1)*(L-2)",
+  "level_stat_growth_per_level": 0.05,
+  "outfits": {
+    "base": {
+      "name": "기본 의상",
+      "hp": 1.0,
+      "attack": 1.0,
+      "defense": 1.0,
+      "healing": 1.0
+    },
+    "balanced": {
+      "name": "상위 · 균형형",
+      "hp": 1.5,
+      "attack": 1.5,
+      "defense": 1.5,
+      "healing": 1.5
+    },
+    "assault": {
+      "name": "상위 · 공격형",
+      "hp": 1.35,
+      "attack": 1.65,
+      "defense": 1.25,
+      "healing": 1.35
+    },
+    "ward": {
+      "name": "상위 · 수호형",
+      "hp": 1.65,
+      "attack": 1.4,
+      "defense": 1.75,
+      "healing": 1.4
+    },
+    "bloom": {
+      "name": "상위 · 회복형",
+      "hp": 1.4,
+      "attack": 1.45,
+      "defense": 1.4,
+      "healing": 1.85
+    },
+    "top": {
+      "name": "최상위 · 별의 의상",
+      "hp": 1.56,
+      "attack": 1.56,
+      "defense": 1.56,
+      "healing": 1.56
+    },
+    "ember": {
+      "name": "상위 · 잿불기사단",
+      "hp": 1.5,
+      "attack": 1.52,
+      "defense": 1.5,
+      "healing": 1.37
+    },
+    "tide": {
+      "name": "상위 · 푸른항해자",
+      "hp": 1.45,
+      "attack": 1.47,
+      "defense": 1.45,
+      "healing": 1.67
+    },
+    "grove": {
+      "name": "상위 · 숲의수호자",
+      "hp": 1.52,
+      "attack": 1.42,
+      "defense": 1.57,
+      "healing": 1.62
+    },
+    "frost": {
+      "name": "상위 · 서리궁정",
+      "hp": 1.57,
+      "attack": 1.45,
+      "defense": 1.62,
+      "healing": 1.45
+    },
+    "storm": {
+      "name": "상위 · 폭풍전령",
+      "hp": 1.42,
+      "attack": 1.57,
+      "defense": 1.37,
+      "healing": 1.42
+    },
+    "moon": {
+      "name": "상위 · 달빛무도회",
+      "hp": 1.37,
+      "attack": 1.55,
+      "defense": 1.32,
+      "healing": 1.6
+    },
+    "dawn": {
+      "name": "상위 · 여명성가대",
+      "hp": 1.46,
+      "attack": 1.43,
+      "defense": 1.48,
+      "healing": 1.73
+    },
+    "dusk": {
+      "name": "상위 · 황혼사냥꾼",
+      "hp": 1.42,
+      "attack": 1.58,
+      "defense": 1.37,
+      "healing": 1.36
+    }
+  },
+  "equipped_sets": 1,
+  "set_changes_all_four_characters": true,
+  "ownership_bonuses_stack": false,
+  "duplicate_upper_thread": 12,
+  "duplicate_top_thread": 40,
+  "thread_per_draw": 1,
+  "first_upper_choice_thread": 40,
+  "later_upper_choice_thread": 60,
+  "upgrade_costs": [
+    10,
+    20,
+    30
+  ],
+  "upgrade_additive_multiplier_per_rank": 0.05,
+  "upgrade_limit": 3,
+  "upgrade_scope": "per_owned_outfit",
+  "color_exchange": "3 spare stars of one color -> 1 selected color",
+  "facility_star_boost": {
+    "stars": 3,
+    "colors": "any",
+    "growth_multiplier": 1.5,
+    "xp_multiplier": 1.5,
+    "per_service_limit": 1
+  },
+  "crafting": "one of each of seven colors -> one rainbow star",
+  "pull_cost_rainbow": 1,
+  "normal_first_clear_stars": 4,
+  "boss_first_clear_stars": "one of each color",
+  "boss_first_clear_rainbows": 2,
+  "repeat_gold_ratio": 0.75,
+  "repeat_stars": 2,
+  "repeat_rainbows": 0,
+  "failure_rewards": 0,
+  "old_chapter_repeat_multiplier": ".85 ** chapters_behind_current_frontier",
+  "repeat_stars_rounding": "stochastic rounding; exact expectation retained",
+  "drop_policy": "settle on clear, no first-clear reward on repeats",
+  "top_outfit_path": "0.03_percent_base_rate_plus_hard_pity_confirmed_by_user",
+  "top_required_for_ending": false,
+  "hard_pity": 300,
+  "pity_resets": "only on top-tier acquisition; upper drops never reset it",
+  "pity_persistence": "saved permanently for the permanent pool, including between sessions",
+  "top_power_target": "about one five-battle map chapter beyond an upper outfit at equal growth and upgrade rank; not a guaranteed skip",
+  "top_boss_condition": {
+    "final_damage_multiplier": 1.05,
+    "incoming_damage_multiplier": 0.95,
+    "applies_only_to": "boss encounters"
+  },
+  "stat_order": "round(base * level_growth * facility_growth * (outfit_multiplier + .05 * outfit_rank + awakening_bonus))",
+  "no_facility_expected_first_wall": "groups 2-3; measured native 2-3, fixed-step 2-2",
+  "target_time": "hours rather than mandatory 60 minutes; no top-rarity requirement",
+  "actual_game_validation": true,
+  "limitations": [
+    "Public map scope is the first 26 forest encounters",
+    "Historical 130-encounter validation predates the 2026-11-15 facility curve and forest retune; current numerical and native revalidation covers forest 26 encounters",
+    "Timings are fixed-step 60fps battle simulation at 1.4x, excluding village/travel/reading"
+  ],
+  "runtime_report": "docs/playtests/forest-tuned-20261115/README.md",
+  "upper_count": 12,
+  "base_draw_rates": {
+    "top": 0.0003,
+    "all_uppers": 0.0197,
+    "each_upper": 0.0016416666666666665,
+    "no_outfit": 0.98
+  },
+  "awakening": {
+    "name": "각성 · 별의 초월자",
+    "base_outfit": "top",
+    "trigger_rank": 3,
+    "visual_id": "top_awakened",
+    "additional_cost": 0,
+    "additive_stat_bonus": 0.1,
+    "max_rank_total_stat_multiplier": 1.81,
+    "boss_final_damage_multiplier": 1.08,
+    "boss_incoming_damage_multiplier": 0.92,
+    "separate_gacha_entry": false,
+    "save_policy": "derived from owned.top >=3; combat effect requires top equipped"
+  },
+  "outfit_expansion_report": "docs/outfits/awakening/README.md",
+  "forest_first_clear_gold": 32,
+  "forest_calibration": "godot-test/data/forest-calibration.json"
+}

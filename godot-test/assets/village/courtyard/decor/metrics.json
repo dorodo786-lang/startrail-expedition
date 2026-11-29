@@ -1,0 +1,178 @@
+{
+  "bench": {
+    "alpha_histogram": [
+      210288,
+      11471,
+      3955,
+      136873,
+      31241
+    ],
+    "has_alpha": true,
+    "opaque_samples": 1951,
+    "size": [
+      1774,
+      887
+    ],
+    "transparent_samples": 13157,
+    "visible_rect": [
+      146,
+      48,
+      1536,
+      800
+    ]
+  },
+  "bunting": {
+    "alpha_histogram": [
+      327224,
+      4689,
+      2118,
+      35616,
+      23485
+    ],
+    "has_alpha": true,
+    "opaque_samples": 1455,
+    "size": [
+      2172,
+      724
+    ],
+    "transparent_samples": 20648,
+    "visible_rect": [
+      100,
+      10,
+      1974,
+      696
+    ]
+  },
+  "fence": {
+    "alpha_histogram": [
+      217253,
+      8602,
+      3302,
+      134839,
+      29136
+    ],
+    "has_alpha": true,
+    "opaque_samples": 1688,
+    "size": [
+      2172,
+      724
+    ],
+    "transparent_samples": 13864,
+    "visible_rect": [
+      28,
+      24,
+      2118,
+      684
+    ]
+  },
+  "flowerbed": {
+    "alpha_histogram": [
+      169594,
+      7813,
+      2885,
+      193166,
+      19674
+    ],
+    "has_alpha": true,
+    "opaque_samples": 1226,
+    "size": [
+      2172,
+      724
+    ],
+    "transparent_samples": 10789,
+    "visible_rect": [
+      36,
+      70,
+      2100,
+      596
+    ]
+  },
+  "hedge": {
+    "alpha_histogram": [
+      213606,
+      5998,
+      2570,
+      144665,
+      26989
+    ],
+    "has_alpha": true,
+    "opaque_samples": 1720,
+    "size": [
+      1774,
+      887
+    ],
+    "transparent_samples": 13385,
+    "visible_rect": [
+      24,
+      108,
+      1724,
+      678
+    ]
+  },
+  "lamppost": {
+    "alpha_histogram": [
+      352084,
+      2735,
+      1065,
+      25642,
+      11690
+    ],
+    "has_alpha": true,
+    "opaque_samples": 708,
+    "size": [
+      1024,
+      1536
+    ],
+    "transparent_samples": 22033,
+    "visible_rect": [
+      290,
+      12,
+      340,
+      1504
+    ]
+  },
+  "provisions": {
+    "alpha_histogram": [
+      163668,
+      4338,
+      2061,
+      122417,
+      100840
+    ],
+    "has_alpha": true,
+    "opaque_samples": 6175,
+    "size": [
+      1752,
+      897
+    ],
+    "transparent_samples": 10391,
+    "visible_rect": [
+      48,
+      22,
+      1664,
+      836
+    ]
+  },
+  "signpost": {
+    "alpha_histogram": [
+      301350,
+      2341,
+      1263,
+      38631,
+      49631
+    ],
+    "has_alpha": true,
+    "opaque_samples": 3108,
+    "size": [
+      1024,
+      1536
+    ],
+    "transparent_samples": 18852,
+    "visible_rect": [
+      54,
+      32,
+      898,
+      1478
+    ]
+  }
+}

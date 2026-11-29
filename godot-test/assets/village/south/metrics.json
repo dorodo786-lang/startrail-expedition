@@ -1,0 +1,90 @@
+{
+  "boundary-birch": {
+    "alpha_histogram": [
+      165509,
+      23466,
+      10510,
+      193733,
+      307
+    ],
+    "has_alpha": true,
+    "opaque_samples": 20,
+    "size": [
+      1166,
+      1349
+    ],
+    "transparent_samples": 10420,
+    "visible_rect": [
+      12,
+      6,
+      1142,
+      1334
+    ]
+  },
+  "boundary-oak": {
+    "alpha_histogram": [
+      154145,
+      9618,
+      4626,
+      222155,
+      2585
+    ],
+    "has_alpha": true,
+    "opaque_samples": 143,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9701,
+    "visible_rect": [
+      18,
+      26,
+      1220,
+      1196
+    ]
+  },
+  "rainbow-star": {
+    "alpha_histogram": [
+      262928,
+      21529,
+      13958,
+      85859,
+      8942
+    ],
+    "has_alpha": true,
+    "opaque_samples": 550,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparent_samples": 16430,
+    "visible_rect": [
+      284,
+      40,
+      968,
+      906
+    ]
+  },
+  "southern-chapel": {
+    "alpha_histogram": [
+      204341,
+      1840,
+      743,
+      47746,
+      138546
+    ],
+    "has_alpha": true,
+    "opaque_samples": 8750,
+    "size": [
+      1024,
+      1536
+    ],
+    "transparent_samples": 12784,
+    "visible_rect": [
+      42,
+      52,
+      942,
+      1448
+    ]
+  }
+}

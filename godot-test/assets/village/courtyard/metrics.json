@@ -1,0 +1,288 @@
+{
+  "bakery": {
+    "alpha_histogram": [
+      155217,
+      1669,
+      1038,
+      160660,
+      74545
+    ],
+    "has_alpha": true,
+    "opaque_samples": 4492,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9776,
+    "visible_rect": [
+      2,
+      68,
+      1252,
+      1080
+    ]
+  },
+  "bathhouse": {
+    "alpha_histogram": [
+      158223,
+      2432,
+      907,
+      56343,
+      175224
+    ],
+    "has_alpha": true,
+    "opaque_samples": 10856,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9977,
+    "visible_rect": [
+      8,
+      92,
+      1240,
+      1050
+    ]
+  },
+  "drink-stall": {
+    "alpha_histogram": [
+      155804,
+      4916,
+      6097,
+      123700,
+      102612
+    ],
+    "has_alpha": true,
+    "opaque_samples": 6282,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9822,
+    "visible_rect": [
+      60,
+      46,
+      1134,
+      1154
+    ]
+  },
+  "flower-shop": {
+    "alpha_histogram": [
+      155009,
+      1817,
+      765,
+      53869,
+      181669
+    ],
+    "has_alpha": true,
+    "opaque_samples": 11202,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9784,
+    "visible_rect": [
+      58,
+      54,
+      1136,
+      1128
+    ]
+  },
+  "forest-gate": {
+    "alpha_histogram": [
+      254616,
+      7201,
+      2669,
+      119627,
+      9016
+    ],
+    "has_alpha": true,
+    "opaque_samples": 504,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 16001,
+    "visible_rect": [
+      86,
+      18,
+      1070,
+      1180
+    ]
+  },
+  "fruit-stall": {
+    "alpha_histogram": [
+      167958,
+      6191,
+      2735,
+      92998,
+      123247
+    ],
+    "has_alpha": true,
+    "opaque_samples": 7672,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 10582,
+    "visible_rect": [
+      20,
+      100,
+      1216,
+      1038
+    ]
+  },
+  "garden": {
+    "alpha_histogram": [
+      191322,
+      9302,
+      3675,
+      181986,
+      6844
+    ],
+    "has_alpha": true,
+    "opaque_samples": 347,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 12035,
+    "visible_rect": [
+      14,
+      32,
+      1222,
+      1142
+    ]
+  },
+  "inn": {
+    "alpha_histogram": [
+      126390,
+      2508,
+      946,
+      171984,
+      91301
+    ],
+    "has_alpha": true,
+    "opaque_samples": 5524,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 7955,
+    "visible_rect": [
+      26,
+      26,
+      1204,
+      1166
+    ]
+  },
+  "restaurant": {
+    "alpha_histogram": [
+      170393,
+      2193,
+      1020,
+      53577,
+      165946
+    ],
+    "has_alpha": true,
+    "opaque_samples": 10230,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 10742,
+    "visible_rect": [
+      32,
+      54,
+      1196,
+      1112
+    ]
+  },
+  "snack-stall": {
+    "alpha_histogram": [
+      155887,
+      3455,
+      1746,
+      130952,
+      101089
+    ],
+    "has_alpha": true,
+    "opaque_samples": 6193,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9838,
+    "visible_rect": [
+      42,
+      44,
+      1170,
+      1134
+    ]
+  },
+  "tearoom": {
+    "alpha_histogram": [
+      185640,
+      2164,
+      873,
+      128724,
+      75728
+    ],
+    "has_alpha": true,
+    "opaque_samples": 4558,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 11679,
+    "visible_rect": [
+      22,
+      166,
+      1208,
+      972
+    ]
+  },
+  "workshop": {
+    "alpha_histogram": [
+      188383,
+      2016,
+      803,
+      71775,
+      130152
+    ],
+    "has_alpha": true,
+    "opaque_samples": 7995,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 11870,
+    "visible_rect": [
+      44,
+      16,
+      1164,
+      1192
+    ]
+  },
+  "yakitori-stall": {
+    "alpha_histogram": [
+      145810,
+      4259,
+      1899,
+      73662,
+      167499
+    ],
+    "has_alpha": true,
+    "opaque_samples": 10375,
+    "size": [
+      1254,
+      1254
+    ],
+    "transparent_samples": 9194,
+    "visible_rect": [
+      34,
+      24,
+      1188,
+      1166
+    ]
+  }
+}

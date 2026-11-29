@@ -1,0 +1,89 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://game.gd" id="1"]
+[ext_resource type="Script" path="res://battle_world.gd" id="2"]
+[ext_resource type="Shader" path="res://battle_stage.gdshader" id="5"]
+[ext_resource type="Texture2D" path="res://assets/stage/forest-ledge-loop.png" id="6"]
+[ext_resource type="Script" path="res://ultimate_cutin.gd" id="8"]
+[ext_resource type="Shader" path="res://ultimate_impact.gdshader" id="9"]
+
+[sub_resource type="ShaderMaterial" id="BackgroundMaterial"]
+shader = ExtResource("5")
+shader_parameter/stage_art = ExtResource("6")
+
+[sub_resource type="ShaderMaterial" id="UltimateImpactMaterial"]
+resource_local_to_scene = true
+shader = ExtResource("9")
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.98, 0.975, 0.935, 1)
+
+[node name="BattlePanel" type="SubViewportContainer" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+stretch = true
+
+[node name="BattleViewport" type="SubViewport" parent="BattlePanel"]
+size = Vector2i(1080, 1920)
+own_world_3d = true
+gui_disable_input = true
+
+[node name="BattleWorld" type="Node3D" parent="BattlePanel/BattleViewport"]
+script = ExtResource("2")
+
+[node name="BackdropLayer" type="CanvasLayer" parent="BattlePanel/BattleViewport/BattleWorld"]
+layer = -1
+
+[node name="Horizon" type="ColorRect" parent="BattlePanel/BattleViewport/BattleWorld/BackdropLayer"]
+material = SubResource("BackgroundMaterial")
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Camera3D" type="Camera3D" parent="BattlePanel/BattleViewport/BattleWorld"]
+position = Vector3(29.2, 5.915, -0.85)
+current = true
+keep_aspect = 0
+projection = 1
+size = 12.35
+near = 0.15
+far = 145.0
+
+[node name="Party" type="Node3D" parent="BattlePanel/BattleViewport/BattleWorld"]
+
+[node name="Enemies" type="Node3D" parent="BattlePanel/BattleViewport/BattleWorld"]
+
+[node name="Effects" type="Node3D" parent="BattlePanel/BattleViewport/BattleWorld"]
+
+[node name="UltimateImpact" type="ColorRect" parent="."]
+visible = false
+material = SubResource("UltimateImpactMaterial")
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="UltimateCutIn" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+clip_contents = true
+script = ExtResource("8")
